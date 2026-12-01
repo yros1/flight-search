@@ -84,3 +84,28 @@ class DataManager:
         response.raise_for_status()
         logger.info("Lowest price updated for row %s", row_id)
 
+    def get_customer_emails(self):
+        """Retrieve users emails data from the Google Sheet."""
+        endpoint = f"{self.__base_url}/{self.__username}/flightDeals/users"
+
+        headers = {
+            "Content-Type": "application/json",
+            "Authorization": f"{self.__authentication_bearer_token}",
+        }
+
+        cache_path = Path(__file__).parent / "Cache" / "sheety_emails_cache"
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+
+        session = requests_cache.CachedSession(
+            cache_name=cache_path,
+            backend="sqlite",
+            expire_after=timedelta(hours=12),
+        )
+
+        logger.info("Retrieving users emails from Sheety")
+        response = session.get(url=endpoint, timeout=5, headers=headers)
+
+        response.raise_for_status()
+        emails_data = response.json()
+        logger.info("Retrieved users emails data")
+        return emails_data

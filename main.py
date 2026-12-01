@@ -90,6 +90,8 @@ for price in prices["prices"]:
             "flight_stops": stops
         }
 
+        email_address: dict[str, Any] = data_manager.get_customer_emails()
+
         if cheapest_price < expected_price:
             data_manager.update_lowest_price(
                 row_id=price["id"],
