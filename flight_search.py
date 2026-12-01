@@ -2,8 +2,12 @@ import logging
 import os
 from datetime import date, timedelta
 from pathlib import Path
+from typing import Any
 
 import requests_cache
+
+class NoFlightFoundError(RuntimeError):
+    """Exception raised when no flight was found for a given city code."""
 
 logger = logging.getLogger(__name__)
 
@@ -15,7 +19,11 @@ class FlightSearch:
         """Initialize the Flights API base URL."""
         self.__base_url = "https://app.100daysofpython.dev"
 
-    def get_flights(self, destination_city_code):
+    def get_flights(
+            self,
+            destination_city_code,
+            is_direct=True
+    ) -> dict[str, Any]:
         """Return the cheapest flight to the given IATA city code."""
         flight_api_key = os.getenv("FLIGHTS_API_KEY")
 
@@ -37,9 +45,11 @@ class FlightSearch:
             "type": 1,
             "adults": 1,
             "currency": "GBP",
-            "stops": 1,
             "api_key": flight_api_key,
         }
+
+        if is_direct:
+            parameters["stops"] = 1 # 1 = nonstop only. Omit for any number of stops.
 
         cache_path = Path(__file__).parent / "Cache" / "flight_search_cache"
         cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -63,17 +73,29 @@ class FlightSearch:
                 f"Flight API returned error: {error_message}"
             )
 
-        flights = (
-            flights_data.get("best_flights", [])
-            + flights_data.get("other_flights", [])
-        )
+        best_flights = flights_data.get("best_flights", [])
+        other_flights = flights_data.get("other_flights", [])
+        if not is_direct:
+            flights = [
+                flight
+                for flight in best_flights + other_flights
+                if flight.get("layovers")
+            ]
+            logger.info(f"::::::::> Found {len(flights)} indirect flights")
+        else:
+            flights = (
+                    best_flights
+                    + other_flights
+            )
+            logger.info(f"::::::::> Found {len(flights)} direct flights")
 
         if not flights:
             logger.warning("No flights found for %s", destination_city_code)
-            raise RuntimeError(
+            raise NoFlightFoundError(
                 f"No flights found for destination {destination_city_code}."
             )
 
         cheapest = min(flights, key=lambda flight: float(flight["price"]))
         logger.info("Found cheapest flight to %s", destination_city_code)
+        logger.debug("::::::::> Cheapest flight \n%s", cheapest)
         return cheapest

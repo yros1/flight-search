@@ -219,6 +219,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# sqlite database files created for caching or testing purposes
+# SQLite database files created for caching or testing purposes
 sheety_prices_cache.sqlite
 flight_search_cache.sqlite

@@ -1,0 +1,313 @@
+{
+  "airports": [
+    {
+      "arrival": [
+        {
+          "airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport"
+          },
+          "city": "Tokyo",
+          "country": "Japan",
+          "country_code": "JP",
+          "image": "https://www.gstatic.com/flights/airport_images/hnd_large.jpg",
+          "thumbnail": "https://www.gstatic.com/flights/airport_images/hnd_thumb.jpg"
+        }
+      ],
+      "departure": [
+        {
+          "airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport"
+          },
+          "city": "London",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "image": "https://www.gstatic.com/flights/airport_images/lhr_large.jpg",
+          "thumbnail": "https://www.gstatic.com/flights/airport_images/lhr_thumb.jpg"
+        }
+      ]
+    },
+    {
+      "arrival": [
+        {
+          "airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport"
+          },
+          "city": "London",
+          "country": "United Kingdom",
+          "country_code": "GB",
+          "image": "https://www.gstatic.com/flights/airport_images/lhr_large.jpg",
+          "thumbnail": "https://www.gstatic.com/flights/airport_images/lhr_thumb.jpg"
+        }
+      ],
+      "departure": [
+        {
+          "airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport"
+          },
+          "city": "Tokyo",
+          "country": "Japan",
+          "country_code": "JP",
+          "image": "https://www.gstatic.com/flights/airport_images/hnd_large.jpg",
+          "thumbnail": "https://www.gstatic.com/flights/airport_images/hnd_thumb.jpg"
+        }
+      ]
+    }
+  ],
+  "best_flights": [
+    {
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "carbon_emissions": {
+        "difference_percent": -14,
+        "this_flight": 862000,
+        "typical_for_this_route": 1006215
+      },
+      "departure_token": "eyJvcmlnaW4iOiJMSFIiLCJkZXN0aW5hdGlvbiI6IkhORCIsIm91dGJvdW5kRGF0ZSI6IjIwMjYtMTEtMjMiLCJjYXJyaWVycyI6IkJBIiwiZmxpZ2h0TnVtYmVycyI6IjUiLCJsZWdzIjoxfQ==",
+      "extensions": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "No ticket changes",
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "flights": [
+        {
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "airplane": "Boeing 777-300ER",
+          "arrival_airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport",
+            "time": "2026-11-24 01:20"
+          },
+          "departure_airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport",
+            "time": "2026-11-23 13:40"
+          },
+          "duration": 700,
+          "extensions": [
+            "Average legroom (31 in)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 862 kg"
+          ],
+          "flight_number": "BA 5",
+          "legroom": "31 in",
+          "travel_class": "Economy"
+        }
+      ],
+      "price": 918,
+      "total_duration": 700,
+      "type": "Round trip"
+    },
+    {
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JL.png",
+      "carbon_emissions": {
+        "difference_percent": -29,
+        "this_flight": 719000,
+        "typical_for_this_route": 1006215
+      },
+      "departure_token": "eyJvcmlnaW4iOiJMSFIiLCJkZXN0aW5hdGlvbiI6IkhORCIsIm91dGJvdW5kRGF0ZSI6IjIwMjYtMTEtMjMiLCJjYXJyaWVycyI6IkpMIiwiZmxpZ2h0TnVtYmVycyI6IjQ0IiwibGVncyI6MX0=",
+      "extensions": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "No ticket changes",
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "flights": [
+        {
+          "airline": "Japan Airlines",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/JL.png",
+          "airplane": "Boeing 787-9",
+          "arrival_airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport",
+            "time": "2026-11-23 23:34"
+          },
+          "departure_airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport",
+            "time": "2026-11-23 11:40"
+          },
+          "duration": 714,
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 719 kg"
+          ],
+          "flight_number": "JL 44",
+          "legroom": "32 in",
+          "travel_class": "Economy"
+        }
+      ],
+      "price": 973,
+      "total_duration": 714,
+      "type": "Round trip"
+    },
+    {
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+      "carbon_emissions": {
+        "difference_percent": -14,
+        "this_flight": 862000,
+        "typical_for_this_route": 1006215
+      },
+      "departure_token": "eyJvcmlnaW4iOiJMSFIiLCJkZXN0aW5hdGlvbiI6IkhORCIsIm91dGJvdW5kRGF0ZSI6IjIwMjYtMTEtMjMiLCJjYXJyaWVycyI6IkJBIiwiZmxpZ2h0TnVtYmVycyI6IjciLCJsZWdzIjoxfQ==",
+      "extensions": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "No ticket changes",
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "flights": [
+        {
+          "airline": "British Airways",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/BA.png",
+          "airplane": "Boeing 777-300ER",
+          "arrival_airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport",
+            "time": "2026-11-24 06:34"
+          },
+          "departure_airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport",
+            "time": "2026-11-23 18:00"
+          },
+          "duration": 754,
+          "extensions": [
+            "Average legroom (31 in)",
+            "Wi-Fi for a fee",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 862 kg"
+          ],
+          "flight_number": "BA 7",
+          "legroom": "31 in",
+          "travel_class": "Economy"
+        }
+      ],
+      "price": 1124,
+      "total_duration": 754,
+      "type": "Round trip"
+    }
+  ],
+  "other_flights": [
+    {
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+      "carbon_emissions": {
+        "difference_percent": -29,
+        "this_flight": 719000,
+        "typical_for_this_route": 1006215
+      },
+      "departure_token": "eyJvcmlnaW4iOiJMSFIiLCJkZXN0aW5hdGlvbiI6IkhORCIsIm91dGJvdW5kRGF0ZSI6IjIwMjYtMTEtMjMiLCJjYXJyaWVycyI6Ik5IIiwiZmxpZ2h0TnVtYmVycyI6IjIxMSIsImxlZ3MiOjF9",
+      "extensions": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "No ticket changes",
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "flights": [
+        {
+          "airline": "ANA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+          "airplane": "Boeing 787-9",
+          "arrival_airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport",
+            "time": "2026-11-24 00:54"
+          },
+          "departure_airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport",
+            "time": "2026-11-23 12:50"
+          },
+          "duration": 724,
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 719 kg"
+          ],
+          "flight_number": "NH 211",
+          "legroom": "32 in",
+          "travel_class": "Economy"
+        }
+      ],
+      "price": 1127,
+      "total_duration": 724,
+      "type": "Round trip"
+    },
+    {
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+      "carbon_emissions": {
+        "difference_percent": -14,
+        "this_flight": 862000,
+        "typical_for_this_route": 1006215
+      },
+      "departure_token": "eyJvcmlnaW4iOiJMSFIiLCJkZXN0aW5hdGlvbiI6IkhORCIsIm91dGJvdW5kRGF0ZSI6IjIwMjYtMTEtMjMiLCJjYXJyaWVycyI6Ik5IIiwiZmxpZ2h0TnVtYmVycyI6IjIwMSIsImxlZ3MiOjF9",
+      "extensions": [
+        "Checked baggage for a fee",
+        "Fare non-refundable, taxes may be refundable",
+        "No ticket changes",
+        "Bag and fare conditions depend on the return flight"
+      ],
+      "flights": [
+        {
+          "airline": "ANA",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/NH.png",
+          "airplane": "Boeing 777-300ER",
+          "arrival_airport": {
+            "id": "HND",
+            "name": "Tokyo Haneda Airport",
+            "time": "2026-11-24 07:52"
+          },
+          "departure_airport": {
+            "id": "LHR",
+            "name": "Heathrow Airport",
+            "time": "2026-11-23 19:55"
+          },
+          "duration": 717,
+          "extensions": [
+            "Above average legroom (32 in)",
+            "Free Wi-Fi",
+            "In-seat USB outlet",
+            "Carbon emissions estimate: 862 kg"
+          ],
+          "flight_number": "NH 201",
+          "legroom": "32 in",
+          "travel_class": "Economy"
+        }
+      ],
+      "price": 1256,
+      "total_duration": 717,
+      "type": "Round trip"
+    }
+  ],
+  "search_metadata": {
+    "created_at": "2026-11-22 09:56:05 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights",
+    "id": "mock6b02bc35",
+    "json_endpoint": "https://teaching-app.local/searches/mock6b02bc35.json",
+    "prettify_html_file": "https://teaching-app.local/searches/mock6b02bc35.prettify",
+    "processed_at": "2026-11-22 09:56:05 UTC",
+    "raw_html_file": "https://teaching-app.local/searches/mock6b02bc35.html",
+    "status": "Success",
+    "total_time_taken": 0.5
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "departure_id": "LHR",
+    "arrival_id": "HND",
+    "outbound_date": "2026-11-23",
+    "type": "1",
+    "adults": "1",
+    "currency": "GBP",
+    "gl": "us",
+    "hl": "en",
+    "return_date": "2027-05-21",
+    "stops": "1"
+  }
+}
