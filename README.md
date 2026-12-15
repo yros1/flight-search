@@ -1,6 +1,6 @@
 # Flight Deals Search
 
-A Python application that searches for flight deals, compares them with target prices stored in a Google Sheet, and sends a WhatsApp notification when a lower fare is found.
+A Python application that searches for flight deals, compares them with target prices stored in a Google Sheet, and sends WhatsApp and email notifications when a lower fare is found.
 
 ## Features
 
@@ -9,6 +9,7 @@ A Python application that searches for flight deals, compares them with target p
 - Finds the cheapest available flight
 - Updates the Google Sheet when a lower fare is found
 - Sends flight deal notifications through Twilio WhatsApp
+- Sends flight deal emails to customers listed in the Google Sheet
 - Caches API responses using SQLite
 
 ## Technologies
@@ -17,6 +18,7 @@ A Python application that searches for flight deals, compares them with target p
 - Requests
 - Requests-Cache
 - Twilio
+- Python standard library: `smtplib` and `email` (`EmailMessage`)
 - python-dotenv
 - Sheety API
 - Flights API
@@ -46,7 +48,11 @@ TWILIO_ACCOUNT_SID=your_twilio_account_sid
 TWILIO_AUTH_TOKEN=your_twilio_auth_token
 TWILIO_WHATSAPP_FROM=whatsapp:+123456789
 TWILIO_WHATSAPP_TO=whatsapp:+123456789
+EMAIL_ADDRESS=your_email_address
+EMAIL_PASSWORD=your_email_password
 ```
+
+Email is currently sent through `smtp.ethereal.email`, a testing service that captures messages rather than delivering them to real customer inboxes. Configure a production SMTP provider before sending real emails.
 
 Never commit `.env` or API credentials.
 
@@ -71,6 +77,7 @@ The application:
 3. Compares the cheapest fare with the stored target price.
 4. Updates the sheet when a lower fare is found.
 5. Sends a WhatsApp notification containing the flight details.
+6. Emails the flight deal to customers in the sheet's users tab.
 
 ## Cache
 
