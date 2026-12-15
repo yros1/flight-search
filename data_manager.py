@@ -84,7 +84,7 @@ class DataManager:
         response.raise_for_status()
         logger.info("Lowest price updated for row %s", row_id)
 
-    def get_customer_emails(self):
+    def get_users_data(self):
         """Retrieve users emails data from the Google Sheet."""
         endpoint = f"{self.__base_url}/{self.__username}/flightDeals/users"
 

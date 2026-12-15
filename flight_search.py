@@ -81,13 +81,13 @@ class FlightSearch:
                 for flight in best_flights + other_flights
                 if flight.get("layovers")
             ]
-            logger.info(f"::::::::> Found {len(flights)} indirect flights")
+            logger.info(f"Found {len(flights)} indirect flights")
         else:
             flights = (
                     best_flights
                     + other_flights
             )
-            logger.info(f"::::::::> Found {len(flights)} direct flights")
+            logger.info(f"Found {len(flights)} direct flights")
 
         if not flights:
             logger.warning("No flights found for %s", destination_city_code)
@@ -97,5 +97,5 @@ class FlightSearch:
 
         cheapest = min(flights, key=lambda flight: float(flight["price"]))
         logger.info("Found cheapest flight to %s", destination_city_code)
-        logger.debug("::::::::> Cheapest flight \n%s", cheapest)
+        logger.debug("Cheapest flight details: \n%s", cheapest)
         return cheapest
